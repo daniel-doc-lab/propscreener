@@ -1,8 +1,8 @@
 {
  "meta": {
-  "genereret": "2026-11-27T14:21:01+00:00",
+  "genereret": "2026-11-28T13:28:56+00:00",
   "version": "0.1.0",
-  "antal": 157,
+  "antal": 158,
   "demo": false,
   "kilder_aktive": [
    "statstidende:web",
@@ -14,17 +14,17 @@
    "ejerfortegnelsen"
   ],
   "stats": {
-   "started": "2026-11-27T13:49:54+00:00",
-   "dekreter": 2376,
+   "started": "2026-11-28T12:57:39+00:00",
+   "dekreter": 2372,
    "tvangsauktioner": 5,
-   "auktioner_i_alt": 425,
-   "boer_med_relationer": 713,
-   "beriget_cvr": 2375,
-   "beriget_regnskab": 1779,
+   "auktioner_i_alt": 419,
+   "boer_med_relationer": 708,
+   "beriget_cvr": 2371,
+   "beriget_regnskab": 1775,
    "beriget_ejf": 0,
    "over_min_score": 106,
    "min_score": 25,
-   "bevaret_fra_tidligere": 51,
+   "bevaret_fra_tidligere": 52,
    "kilder_aktive": [
     "statstidende:web",
     "apicvr-rest",
@@ -35,7 +35,7 @@
     "ejerfortegnelsen"
    ],
    "fejl": [
-    "cvrapi.dk kvote opbrugt: HTTP 403 for https://cvrapi.dk/api: {\"error\":\"QUOTA_EXCEEDED\",\"message\":\"Your quota has been exceeded. Reach out if you are certain this is a error. https://cvrapi.dk/contact\",\"ip\":\"172.203.212.194\"}"
+    "cvrapi.dk kvote opbrugt: HTTP 403 for https://cvrapi.dk/api: {\"error\":\"QUOTA_EXCEEDED\",\"message\":\"Your quota has been exceeded. Reach out if you are certain this is a error. https://cvrapi.dk/contact\",\"ip\":\"40.75.9.130\"}"
    ]
   }
  },
@@ -192,7 +192,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:54:52+00:00"
+   "sidst_opdateret": "2026-11-28T13:02:56+00:00"
   },
   {
    "id": "33377088",
@@ -830,7 +830,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:54:57+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:00+00:00"
   },
   {
    "id": "39268876",
@@ -1040,7 +1040,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:54:54+00:00"
+   "sidst_opdateret": "2026-11-28T13:02:57+00:00"
   },
   {
    "id": "34483906",
@@ -1183,7 +1183,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:54:51+00:00"
+   "sidst_opdateret": "2026-11-28T13:02:55+00:00"
   },
   {
    "id": "34597227",
@@ -1304,7 +1304,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:54:55+00:00"
+   "sidst_opdateret": "2026-11-28T13:02:58+00:00"
   },
   {
    "id": "10386691",
@@ -1439,7 +1439,128 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:54:55+00:00"
+   "sidst_opdateret": "2026-11-28T13:02:58+00:00"
+  },
+  {
+   "id": "29196664",
+   "statstidende_id": "S26112026-266",
+   "statstidende_url": "https://www.statstidende.dk/messages/S26112026-266",
+   "meddelelsestype": "Konkursdekret",
+   "offentliggjort": "2026-11-28",
+   "dekretdato": "2026-11-26",
+   "fristdag": "2026-11-23",
+   "anmeldelsesfrist": "2026-12-26",
+   "skiftesamling": null,
+   "fordringsproevelse": null,
+   "skifteret": {
+    "navn": "Skifteretten i Aarhus",
+    "sagsnummer": "2640/2026"
+   },
+   "kurator": {
+    "navn": "32337120",
+    "firma": null,
+    "adresse": null,
+    "postnr": null,
+    "by": null,
+    "telefon": null,
+    "email": null,
+    "advokatsamfundet_url": "https://www.advokatsamfundet.dk/find-advokat/?q=32337120"
+   },
+   "selskab": {
+    "cvr": "29196664",
+    "navn": "STEEN LAUSCH HOLDING ApS",
+    "binavne": [],
+    "selskabsform": "ApS",
+    "branchekode": "682030",
+    "branchetekst": "Anden udlejning af boliger",
+    "bibrancher": [],
+    "adresse": "Stenhøj 4",
+    "postnr": "8520",
+    "by": "Lystrup",
+    "kommune": null,
+    "region": "Midtjylland",
+    "stiftet": "2005-11-28",
+    "status": "UNDERTVANGSOPLØSNING",
+    "ansatte": null,
+    "ejere": [],
+    "ledelse": [],
+    "cvr_url": "https://datacvr.virk.dk/enhed/virksomhed/29196664",
+    "formaal": null,
+    "lat": null,
+    "lon": null
+   },
+   "regnskab": {
+    "regnskabsaar_slut": "2024-12-31",
+    "kilde_url": "http://regnskaber.virk.dk/46669192/amNsb3VkczovLzAzL2RkL2I3L2JiL2I0L2UxNzktNDE2NS1iYzE5LTY5NWY0ODNlY2VkYw.xml",
+    "aktiver": 2509496,
+    "egenkapital": -1496692,
+    "investeringsejendomme": null,
+    "grunde_og_bygninger": 2502732,
+    "materielle_anlaeg": 2502732,
+    "realkreditgaeld": 991646,
+    "langfristet_gaeld": 991646,
+    "kortfristet_gaeld": 2772872,
+    "omsaetning": null,
+    "bruttofortjeneste": 9588,
+    "aarets_resultat": -170708,
+    "ansatte": 1,
+    "ejendomsvaerdi_bogfoert": 2502732,
+    "ejendomsandel_pct": 99.7,
+    "soliditet_pct": -59.6,
+    "ltv_pct": 39.6,
+    "samlet_gaeld": 3764518
+   },
+   "ejendomme": [],
+   "signaler": [
+    {
+     "kode": "xbrl_grunde_bygninger",
+     "beskrivelse": "Grunde og bygninger bogført til 2.502.732 kr.",
+     "point": 40,
+     "kilde": "Årsrapport (XBRL)"
+    },
+    {
+     "kode": "xbrl_realkredit",
+     "beskrivelse": "Realkreditgæld 991.646 kr. (kræver pant i fast ejendom)",
+     "point": 25,
+     "kilde": "Årsrapport (XBRL)"
+    },
+    {
+     "kode": "branche_ejendom",
+     "beskrivelse": "Hovedbranche 68.20.30 Anden udlejning af boliger",
+     "point": 30,
+     "kilde": "CVR"
+    },
+    {
+     "kode": "navn_invest",
+     "beskrivelse": "Selskabsnavn indikerer investering/holding",
+     "point": 5,
+     "kilde": "CVR"
+    }
+   ],
+   "score": 100,
+   "konfidens": "høj",
+   "ejendomstype_hoved": "Bolig",
+   "raa_tekst": "STEEN LAUSCH HOLDING ApS\nVed dekret af 26.11.2026 har Skifteretten i Aarhus taget\n\nSTEEN LAUSCH HOLDING ApS\nCVR-nr: 29196664\nStenhøj 4\n8520 Lystrup\nSagsnr: 2640/2026\n\nunder konkursbehandling efter begæring modtaget den 23. november 2026\n\nKurator er advokat Jens Weinkouff Højmark, Østre Havnegade 12, 9000 Aalborg.\n\nEventuel anmodning om valg af kurator og kreditorudvalg skal fremsættes skriftligt over for skifteretten senest 3 uger efter denne bekendtgørelse.\n\nEnhver, der har fordring eller andet krav mod skyldneren, opfordres til inden 4 uger efter denne bekendtgørelse til boets kurator at anmelde sit krav opgjort pr. 26.11.2026. Anmeldelsen bør være vedlagt dokumentation for kravet.\n\nAnmeldelse indgivet under forudgående likvidation til likvidator, advokat Jens Weinkouff Højmark, tages i betragtning uden ny anmeldelse, dog må eventuelle renter opgjort pr. konkursdagen anmeldes.\n\nKurator\nJens Weinkouff Højmark\nKurator CVR-nr: 32337120\nØstre Havnegade 12\n9000 Aalborg\n\nSkifteret\nRetten i Aarhus",
+   "links": {
+    "cvr": "https://datacvr.virk.dk/enhed/virksomhed/29196664",
+    "statstidende": "https://www.statstidende.dk/messages/S26112026-266",
+    "aarsrapport": "http://regnskaber.virk.dk/46669192/amNsb3VkczovLzAzL2RkL2I3L2JiL2I0L2UxNzktNDE2NS1iYzE5LTY5NWY0ODNlY2VkYw.xml",
+    "regnskaber": "https://datacvr.virk.dk/enhed/virksomhed/29196664?tab=regnskaber",
+    "kort": "https://www.google.com/maps/search/?api=1&query=Stenhøj+4,+8520+Lystrup",
+    "tinglysning": "https://www.tinglysning.dk",
+    "ois": "https://www.ois.dk",
+    "kurator_opslag": "https://www.advokatsamfundet.dk/find-advokat/?q=32337120"
+   },
+   "kilder": [
+    "statstidende",
+    "regnskab-xbrl",
+    "apicvr-rest"
+   ],
+   "noter": [
+    "Ejerfortegnelsen kunne ikke slås op"
+   ],
+   "relationer": [],
+   "sidst_opdateret": "2026-11-28T13:03:02+00:00"
   },
   {
    "id": "41553308",
@@ -1844,7 +1965,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:06+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:11+00:00"
   },
   {
    "id": "41887885",
@@ -1959,7 +2080,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:05+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:10+00:00"
   },
   {
    "id": "71106217",
@@ -2127,7 +2248,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:04+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:09+00:00"
   },
   {
    "id": "31773261",
@@ -2261,7 +2382,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:03+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:07+00:00"
   },
   {
    "id": "10084059",
@@ -2414,7 +2535,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:01+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:05+00:00"
   },
   {
    "id": "40523286",
@@ -2683,7 +2804,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:10+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:14+00:00"
   },
   {
    "id": "40400508",
@@ -2816,7 +2937,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:07+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:11+00:00"
   },
   {
    "id": "44561832",
@@ -2966,7 +3087,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:07+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:12+00:00"
   },
   {
    "id": "42854980",
@@ -3197,7 +3318,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:54:56+00:00"
+   "sidst_opdateret": "2026-11-28T13:02:59+00:00"
   },
   {
    "id": "42944572",
@@ -3332,7 +3453,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:13+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:18+00:00"
   },
   {
    "id": "42364703",
@@ -3447,7 +3568,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:12+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:17+00:00"
   },
   {
    "id": "44114828",
@@ -3581,7 +3702,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:11+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:16+00:00"
   },
   {
    "id": "40404015",
@@ -3697,7 +3818,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:11+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:15+00:00"
   },
   {
    "id": "34596794",
@@ -3830,7 +3951,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:54:57+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:00+00:00"
   },
   {
    "id": "37767557",
@@ -3946,7 +4067,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:54:56+00:00"
+   "sidst_opdateret": "2026-11-28T13:02:59+00:00"
   },
   {
    "id": "43839284",
@@ -4412,7 +4533,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:18+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:23+00:00"
   },
   {
    "id": "42347841",
@@ -4758,7 +4879,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:33+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:38+00:00"
   },
   {
    "id": "27005128",
@@ -4926,7 +5047,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:54:59+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:03+00:00"
   },
   {
    "id": "40073884",
@@ -5036,7 +5157,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:54:58+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:03+00:00"
   },
   {
    "id": "31500931",
@@ -5164,7 +5285,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:26+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:30+00:00"
   },
   {
    "id": "39410141",
@@ -5327,7 +5448,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:25+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:29+00:00"
   },
   {
    "id": "10083524",
@@ -5474,7 +5595,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:24+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:28+00:00"
   },
   {
    "id": "30691105",
@@ -5681,7 +5802,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:54:58+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:02+00:00"
   },
   {
    "id": "34582491",
@@ -5791,7 +5912,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:21+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:25+00:00"
   },
   {
    "id": "32277470",
@@ -6577,7 +6698,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:06+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:10+00:00"
   },
   {
    "id": "44227584",
@@ -6687,7 +6808,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:05+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:09+00:00"
   },
   {
    "id": "40085327",
@@ -6796,7 +6917,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:04+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:08+00:00"
   },
   {
    "id": "16843741",
@@ -6923,7 +7044,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:03+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:07+00:00"
   },
   {
    "id": "34485216",
@@ -6964,8 +7085,8 @@
     "kommune": null,
     "region": "Nordjylland",
     "stiftet": "1971-12-31",
-    "status": "NORMAL",
-    "ansatte": 165,
+    "status": "UNDERKONKURS",
+    "ansatte": 160,
     "ejere": [],
     "ledelse": [],
     "cvr_url": "https://datacvr.virk.dk/enhed/virksomhed/34485216",
@@ -7051,7 +7172,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:02+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:06+00:00"
   },
   {
    "id": "40603131",
@@ -7179,7 +7300,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:01+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:05+00:00"
   },
   {
    "id": "42035068",
@@ -7288,7 +7409,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:00+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:04+00:00"
   },
   {
    "id": "43949160",
@@ -7423,7 +7544,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:00+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:04+00:00"
   },
   {
    "id": "36492139",
@@ -7768,7 +7889,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:09+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:14+00:00"
   },
   {
    "id": "27359663",
@@ -7932,7 +8053,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:09+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:13+00:00"
   },
   {
    "id": "42956945",
@@ -8041,7 +8162,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:08+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:13+00:00"
   },
   {
    "id": "30485785",
@@ -8150,7 +8271,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:08+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:12+00:00"
   },
   {
    "id": "37902896",
@@ -8478,7 +8599,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:14+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:19+00:00"
   },
   {
    "id": "44049090",
@@ -8606,7 +8727,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:14+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:18+00:00"
   },
   {
    "id": "34587434",
@@ -8715,7 +8836,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:35+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:40+00:00"
   },
   {
    "id": "28311435",
@@ -8824,7 +8945,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:13+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:17+00:00"
   },
   {
    "id": "28974124",
@@ -8933,7 +9054,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:12+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:16+00:00"
   },
   {
    "id": "33381670",
@@ -9042,7 +9163,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:10+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:15+00:00"
   },
   {
    "id": "41982659",
@@ -10192,7 +10313,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:20+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:25+00:00"
   },
   {
    "id": "43167731",
@@ -10321,7 +10442,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:19+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:24+00:00"
   },
   {
    "id": "26712815",
@@ -10480,7 +10601,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:19+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:24+00:00"
   },
   {
    "id": "38532499",
@@ -10794,7 +10915,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:18+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:23+00:00"
   },
   {
    "id": "42434434",
@@ -10958,7 +11079,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:56:04+00:00"
+   "sidst_opdateret": "2026-11-28T13:04:09+00:00"
   },
   {
    "id": "43242164",
@@ -11067,7 +11188,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:56:02+00:00"
+   "sidst_opdateret": "2026-11-28T13:04:06+00:00"
   },
   {
    "id": "35401725",
@@ -11195,7 +11316,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:17+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:22+00:00"
   },
   {
    "id": "43590936",
@@ -11323,7 +11444,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:17+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:22+00:00"
   },
   {
    "id": "45688992",
@@ -11431,7 +11552,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:57+00:00"
+   "sidst_opdateret": "2026-11-28T13:04:01+00:00"
   },
   {
    "id": "25511824",
@@ -11558,7 +11679,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:16+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:21+00:00"
   },
   {
    "id": "35052542",
@@ -11738,7 +11859,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:16+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:21+00:00"
   },
   {
    "id": "43931946",
@@ -11779,7 +11900,7 @@
     "kommune": null,
     "region": "Hovedstaden",
     "stiftet": "2023-03-10",
-    "status": "UNDERTVANGSOPLØSNING",
+    "status": "UNDERKONKURS",
     "ansatte": null,
     "ejere": [],
     "ledelse": [],
@@ -11847,7 +11968,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:15+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:20+00:00"
   },
   {
    "id": "27923372",
@@ -11956,7 +12077,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:49+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:54+00:00"
   },
   {
    "id": "43091743",
@@ -12065,7 +12186,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:42+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:47+00:00"
   },
   {
    "id": "45479552",
@@ -12294,7 +12415,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:39+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:44+00:00"
   },
   {
    "id": "42058238",
@@ -12417,7 +12538,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:15+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:19+00:00"
   },
   {
    "id": "41298332",
@@ -13897,7 +14018,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:33+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:38+00:00"
   },
   {
    "id": "42214914",
@@ -14018,7 +14139,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:32+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:37+00:00"
   },
   {
    "id": "41939494",
@@ -14121,7 +14242,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:32+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:37+00:00"
   },
   {
    "id": "31260310",
@@ -14277,7 +14398,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T13:55:31+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:36+00:00"
   },
   {
    "id": "16341940",
@@ -14380,7 +14501,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:31+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:36+00:00"
   },
   {
    "id": "35029605",
@@ -14483,7 +14604,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:30+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:35+00:00"
   },
   {
    "id": "35640827",
@@ -14587,7 +14708,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:30+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:35+00:00"
   },
   {
    "id": "41232641",
@@ -14691,7 +14812,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:29+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:34+00:00"
   },
   {
    "id": "44708604",
@@ -14794,7 +14915,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:28+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:33+00:00"
   },
   {
    "id": "26734584",
@@ -14897,7 +15018,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:29+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:34+00:00"
   },
   {
    "id": "39596326",
@@ -15000,7 +15121,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:28+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:33+00:00"
   },
   {
    "id": "43613367",
@@ -15103,7 +15224,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:27+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:32+00:00"
   },
   {
    "id": "30358325",
@@ -15206,7 +15327,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:26+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:31+00:00"
   },
   {
    "id": "43890514",
@@ -15247,7 +15368,7 @@
     "kommune": null,
     "region": "Nordjylland",
     "stiftet": "2023-03-03",
-    "status": "NORMAL",
+    "status": "UNDERKONKURS",
     "ansatte": 1,
     "ejere": [],
     "ledelse": [],
@@ -15309,7 +15430,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:27+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:32+00:00"
   },
   {
    "id": "43238779",
@@ -15412,7 +15533,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:25+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:30+00:00"
   },
   {
    "id": "40612904",
@@ -15515,7 +15636,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:24+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:29+00:00"
   },
   {
    "id": "41558342",
@@ -15618,7 +15739,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:23+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:28+00:00"
   },
   {
    "id": "41714026",
@@ -15721,7 +15842,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:23+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:27+00:00"
   },
   {
    "id": "42934607",
@@ -15824,7 +15945,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:22+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:27+00:00"
   },
   {
    "id": "44974673",
@@ -15927,7 +16048,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:22+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:26+00:00"
   },
   {
    "id": "37412392",
@@ -16030,7 +16151,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:21+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:26+00:00"
   },
   {
    "id": "36068620",
@@ -16139,7 +16260,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T14:00:27+00:00"
+   "sidst_opdateret": "2026-11-28T13:08:30+00:00"
   },
   {
    "id": "32365655",
@@ -16249,7 +16370,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:59:32+00:00"
+   "sidst_opdateret": "2026-11-28T13:07:31+00:00"
   },
   {
    "id": "44262606",
@@ -16358,7 +16479,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:58:43+00:00"
+   "sidst_opdateret": "2026-11-28T13:06:42+00:00"
   },
   {
    "id": "43613529",
@@ -16467,7 +16588,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:56:42+00:00"
+   "sidst_opdateret": "2026-11-28T13:04:45+00:00"
   },
   {
    "id": "25155688",
@@ -17290,7 +17411,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T14:14:30+00:00"
+   "sidst_opdateret": "2026-11-28T13:22:35+00:00"
   },
   {
    "id": "27111408",
@@ -17393,7 +17514,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T14:14:33+00:00"
+   "sidst_opdateret": "2026-11-28T13:22:38+00:00"
   },
   {
    "id": "39270536",
@@ -17496,7 +17617,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T14:12:23+00:00"
+   "sidst_opdateret": "2026-11-28T13:20:29+00:00"
   },
   {
    "id": "31468051",
@@ -17599,7 +17720,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T14:09:12+00:00"
+   "sidst_opdateret": "2026-11-28T13:17:09+00:00"
   },
   {
    "id": "26817374",
@@ -17701,7 +17822,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T14:08:40+00:00"
+   "sidst_opdateret": "2026-11-28T13:16:37+00:00"
   },
   {
    "id": "33640552",
@@ -17891,7 +18012,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-11-27T14:06:51+00:00"
+   "sidst_opdateret": "2026-11-28T13:14:53+00:00"
   },
   {
    "id": "42869562",
@@ -17995,7 +18116,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T14:05:18+00:00"
+   "sidst_opdateret": "2026-11-28T13:13:16+00:00"
   },
   {
    "id": "42292540",
@@ -18104,7 +18225,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:34+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:39+00:00"
   },
   {
    "id": "34884226",
@@ -18207,7 +18328,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T14:04:59+00:00"
+   "sidst_opdateret": "2026-11-28T13:12:57+00:00"
   },
   {
    "id": "41345330",
@@ -18310,7 +18431,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T14:04:33+00:00"
+   "sidst_opdateret": "2026-11-28T13:12:31+00:00"
   },
   {
    "id": "45559629",
@@ -18413,7 +18534,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T14:03:23+00:00"
+   "sidst_opdateret": "2026-11-28T13:11:21+00:00"
   },
   {
    "id": "41434597",
@@ -18517,7 +18638,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T14:02:52+00:00"
+   "sidst_opdateret": "2026-11-28T13:10:50+00:00"
   },
   {
    "id": "44762595",
@@ -18620,7 +18741,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T14:02:58+00:00"
+   "sidst_opdateret": "2026-11-28T13:10:56+00:00"
   },
   {
    "id": "45071642",
@@ -18723,7 +18844,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T14:02:03+00:00"
+   "sidst_opdateret": "2026-11-28T13:10:01+00:00"
   },
   {
    "id": "40313761",
@@ -19135,7 +19256,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:35+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:40+00:00"
   },
   {
    "id": "44511096",
@@ -19239,7 +19360,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-11-27T13:55:34+00:00"
+   "sidst_opdateret": "2026-11-28T13:03:39+00:00"
   }
  ]
 }

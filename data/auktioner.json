@@ -1,6 +1,6 @@
 {
- "genereret": "2026-11-27T14:21:01+00:00",
- "antal": 717,
+ "genereret": "2026-11-28T13:28:56+00:00",
+ "antal": 718,
  "auktioner": [
   {
    "id": "S08092026-199",
@@ -19330,6 +19330,33 @@
    "rekvirent": "Kurator Jens Højmark",
    "rekvirent_telefon": "72211754",
    "besigtigelse": "HjulmandKaptain Advokatpartnerselskab",
+   "konkursbo_id": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "S26112026-23",
+   "statstidende_url": "https://www.statstidende.dk/messages/S26112026-23",
+   "offentliggjort": "2026-11-28",
+   "auktionsdato": "2027-01-04",
+   "tidspunkt": "13:00",
+   "auktionsnummer": 1,
+   "fogedret": "Retten i Esbjerg",
+   "adresse": "Mølholmvej 6",
+   "postnr": "6740",
+   "by": "Bramming",
+   "region": "Syddanmark",
+   "matrikel": "7 f, Vong By, V. Nykirke",
+   "ejendomstype": "Beboelse",
+   "beskrivelse": "Tinglyst areal 1305 m2, heraf vej 0 m2. Fritliggende enfamiliehus opført i 1930 med om-/tilbygning i 1990 med ydervægge af mursten og tagdækning af fibercement herunder asbest. Ifølge BBR har ejendommen et bebygget areal på 103 m2, heraf areal af dyb kælder 4 m2 og et samlet boligareal på 103 m2. Ejendommen opvarmes af olie og træ. Indretning: Entre/indgang stue, køkken, badeværelse samt to værelser. Førstesalen består af 3 rum og er ikke registeret i BBR. Rekvirenten indestår ikke for lovligheden heraf. Mindre kælder. Der er gulvtæpper i næsten alle rum, laminatgulv i køkken samt klinkegulv p…",
+   "offentlig_vurdering": 833000,
+   "grundvaerdi": 348000,
+   "vurderingsdato": "2022-01-01",
+   "skoedehaver": "Peder Gjerlev Gjerlevsen",
+   "skyldner_cvr": null,
+   "rekvirent": "Alm Brand Forsikring A/S v/advokat Jacob Dreist",
+   "rekvirent_telefon": null,
+   "besigtigelse": "DreistStorgaard Advokater A/S",
    "konkursbo_id": null,
    "lat": null,
    "lon": null
