@@ -1,6 +1,6 @@
 {
- "genereret": "2026-12-10T20:08:21+00:00",
- "antal": 742,
+ "genereret": "2026-12-11T21:23:06+00:00",
+ "antal": 743,
  "auktioner": [
   {
    "id": "S18062026-176",
@@ -19978,6 +19978,33 @@
    "rekvirent": "Nordea Kredit Realkreditaktieselskab v/advokat Bettina Erringsø",
    "rekvirent_telefon": null,
    "besigtigelse": "Njord Law Firm",
+   "konkursbo_id": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "S09122026-154",
+   "statstidende_url": "https://www.statstidende.dk/messages/S09122026-154",
+   "offentliggjort": "2026-12-11",
+   "auktionsdato": "2027-01-11",
+   "tidspunkt": "14:30",
+   "auktionsnummer": 1,
+   "fogedret": "Retten i Esbjerg",
+   "adresse": "Roustvej 150",
+   "postnr": "6818",
+   "by": "Årre",
+   "region": "Syddanmark",
+   "matrikel": "5 æ, Roust By, Grimstrup",
+   "ejendomstype": "Beboelse",
+   "beskrivelse": "Ejendommen er et fritliggende enfamiliehus med et tinglyst areal på 718 m², heraf vej 0 m². Ejendommen er beliggende i landzone i Varde Kommune. Ejendommen er omfattet af kommuneplan 2025-2037. Ejendommen består ifølge BBR af 4 bygninger, fritliggende enfamiliehus (bygningsnr. 1), Udhus (bygningsnr. 3), Carport (bygningsnr. 4) samt Garage (bygningsnr. 5). Bygningsnr. 1 Ejendommen er opført i 1947 i mursten / murede hvidmalede/hvidkalkede ydermure og med tag af tegl. Bebygget areal ifølge BBR 60 m². Bygningens samlede boligareal udgør ifølge BBR 81 m², heraf udgør udnyttet tagetage 21 m². Det f…",
+   "offentlig_vurdering": 663000,
+   "grundvaerdi": 188000,
+   "vurderingsdato": "2024-01-01",
+   "skoedehaver": "Jan Schmidt Sørensen",
+   "skyldner_cvr": null,
+   "rekvirent": "Nykredit Realkredit A/S v/advokat Mark Søtrup",
+   "rekvirent_telefon": null,
+   "besigtigelse": "Advokatpartnerselskabet Kirk Larsen & Ascanius",
    "konkursbo_id": null,
    "lat": null,
    "lon": null
