@@ -1,6 +1,6 @@
 {
  "meta": {
-  "genereret": "2026-12-18T11:01:47+00:00",
+  "genereret": "2026-12-19T10:35:22+00:00",
   "version": "0.1.0",
   "antal": 164,
   "demo": false,
@@ -14,17 +14,17 @@
    "ejerfortegnelsen"
   ],
   "stats": {
-   "started": "2026-12-18T10:31:14+00:00",
-   "dekreter": 2389,
-   "tvangsauktioner": 3,
-   "auktioner_i_alt": 386,
-   "boer_med_relationer": 684,
-   "beriget_cvr": 2385,
-   "beriget_regnskab": 1786,
+   "started": "2026-12-19T10:00:44+00:00",
+   "dekreter": 2387,
+   "tvangsauktioner": 2,
+   "auktioner_i_alt": 387,
+   "boer_med_relationer": 685,
+   "beriget_cvr": 2383,
+   "beriget_regnskab": 1784,
    "beriget_ejf": 0,
-   "over_min_score": 109,
+   "over_min_score": 106,
    "min_score": 25,
-   "bevaret_fra_tidligere": 55,
+   "bevaret_fra_tidligere": 58,
    "kilder_aktive": [
     "statstidende:web",
     "apicvr-rest",
@@ -35,7 +35,7 @@
     "ejerfortegnelsen"
    ],
    "fejl": [
-    "cvrapi.dk kvote opbrugt: HTTP 403 for https://cvrapi.dk/api: {\"error\":\"QUOTA_EXCEEDED\",\"message\":\"Your quota has been exceeded. Reach out if you are certain this is a error. https://cvrapi.dk/contact\",\"ip\":\"172.190.126.125\"}"
+    "cvrapi.dk kvote opbrugt: HTTP 403 for https://cvrapi.dk/api: {\"error\":\"QUOTA_EXCEEDED\",\"message\":\"Your quota has been exceeded. Reach out if you are certain this is a error. https://cvrapi.dk/contact\",\"ip\":\"3.42.157.92\"}"
    ]
   }
  },
@@ -888,7 +888,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:34+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:18+00:00"
   },
   {
    "id": "34483906",
@@ -1031,7 +1031,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:32+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:17+00:00"
   },
   {
    "id": "34597227",
@@ -1152,7 +1152,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:35+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:19+00:00"
   },
   {
    "id": "10386691",
@@ -1287,7 +1287,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:35+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:18+00:00"
   },
   {
    "id": "29196664",
@@ -1408,7 +1408,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:37+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:21+00:00"
   },
   {
    "id": "37839841",
@@ -1657,7 +1657,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:47+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:30+00:00"
   },
   {
    "id": "71106217",
@@ -1825,7 +1825,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:47+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:29+00:00"
   },
   {
    "id": "31773261",
@@ -1959,7 +1959,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:44+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:28+00:00"
   },
   {
    "id": "10084059",
@@ -2112,7 +2112,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:43+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:27+00:00"
   },
   {
    "id": "44620677",
@@ -2246,7 +2246,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:40+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:24+00:00"
   },
   {
    "id": "40523286",
@@ -2648,7 +2648,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:48+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:31+00:00"
   },
   {
    "id": "44561832",
@@ -2763,7 +2763,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:48+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:31+00:00"
   },
   {
    "id": "42854980",
@@ -3129,7 +3129,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:54+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:37+00:00"
   },
   {
    "id": "42364703",
@@ -3244,7 +3244,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:53+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:36+00:00"
   },
   {
    "id": "44114828",
@@ -3378,7 +3378,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:52+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:35+00:00"
   },
   {
    "id": "40404015",
@@ -3494,7 +3494,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:52+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:34+00:00"
   },
   {
    "id": "34596794",
@@ -3644,7 +3644,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:37+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:20+00:00"
   },
   {
    "id": "37767557",
@@ -3685,7 +3685,7 @@
     "kommune": "Thise Udflytter",
     "region": "Nordjylland",
     "stiftet": "2016-05-30",
-    "status": "UNDERTVANGSOPLØSNING",
+    "status": "UNDERKONKURS",
     "ansatte": null,
     "ejere": [],
     "ledelse": [],
@@ -3760,7 +3760,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:36+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:20+00:00"
   },
   {
    "id": "43839284",
@@ -4226,7 +4226,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:00+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:42+00:00"
   },
   {
    "id": "42347841",
@@ -4740,7 +4740,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:39+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:22+00:00"
   },
   {
    "id": "40073884",
@@ -4850,7 +4850,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:38+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:22+00:00"
   },
   {
    "id": "31500931",
@@ -4978,7 +4978,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:36:09+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:50+00:00"
   },
   {
    "id": "39410141",
@@ -5141,7 +5141,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:36:08+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:49+00:00"
   },
   {
    "id": "10083524",
@@ -5288,7 +5288,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:36:07+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:48+00:00"
   },
   {
    "id": "30691105",
@@ -5495,7 +5495,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:38+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:21+00:00"
   },
   {
    "id": "34582491",
@@ -5605,7 +5605,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:04+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:45+00:00"
   },
   {
    "id": "32277470",
@@ -6501,7 +6501,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:47+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:30+00:00"
   },
   {
    "id": "40085327",
@@ -6610,7 +6610,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:45+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:29+00:00"
   },
   {
    "id": "16843741",
@@ -6737,7 +6737,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:45+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:28+00:00"
   },
   {
    "id": "34485216",
@@ -6865,7 +6865,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:44+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:27+00:00"
   },
   {
    "id": "40603131",
@@ -6993,7 +6993,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:43+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:26+00:00"
   },
   {
    "id": "42035068",
@@ -7102,7 +7102,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:42+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:26+00:00"
   },
   {
    "id": "43949160",
@@ -7237,7 +7237,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:42+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:25+00:00"
   },
   {
    "id": "43842080",
@@ -7401,7 +7401,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:41+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:25+00:00"
   },
   {
    "id": "45148696",
@@ -7510,7 +7510,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:41+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:24+00:00"
   },
   {
    "id": "31076706",
@@ -7619,7 +7619,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:40+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:23+00:00"
   },
   {
    "id": "14343571",
@@ -7728,7 +7728,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:39+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:23+00:00"
   },
   {
    "id": "36492139",
@@ -8073,7 +8073,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:50+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:33+00:00"
   },
   {
    "id": "27359663",
@@ -8237,7 +8237,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:50+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:33+00:00"
   },
   {
    "id": "42956945",
@@ -8346,7 +8346,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:49+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:32+00:00"
   },
   {
    "id": "30485785",
@@ -8455,7 +8455,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:49+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:32+00:00"
   },
   {
    "id": "36893575",
@@ -8910,7 +8910,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:18+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:58+00:00"
   },
   {
    "id": "28311435",
@@ -9019,7 +9019,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:54+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:36+00:00"
   },
   {
    "id": "28974124",
@@ -9128,7 +9128,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:53+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:35+00:00"
   },
   {
    "id": "33381670",
@@ -9237,7 +9237,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:51+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:34+00:00"
   },
   {
    "id": "36709073",
@@ -9489,7 +9489,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:55+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:37+00:00"
   },
   {
    "id": "40445935",
@@ -10567,7 +10567,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:36:01+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:43+00:00"
   },
   {
    "id": "38532499",
@@ -10881,7 +10881,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:36:00+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:42+00:00"
   },
   {
    "id": "42434434",
@@ -11045,7 +11045,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:36:57+00:00"
+   "sidst_opdateret": "2026-12-19T10:10:35+00:00"
   },
   {
    "id": "43242164",
@@ -11153,8 +11153,26 @@
    "noter": [
     "Ejerfortegnelsen kunne ikke slås op"
    ],
-   "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:54+00:00"
+   "relationer": [
+    {
+     "id": "43228528",
+     "cvr": "43228528",
+     "navn": "Cardoso Holding ApS",
+     "score": 5,
+     "konfidens": "lav",
+     "dekretdato": "2026-12-17",
+     "branchetekst": "Ikke-finansielle holdingselskaber",
+     "by": "Herlev",
+     "ejendomsvaerdi": null,
+     "antal_ejendomme": 0,
+     "statstidende_url": "https://www.statstidende.dk/messages/S17122026-143",
+     "i_registret": false,
+     "grund": [
+      "samme hjemstedsadresse"
+     ]
+    }
+   ],
+   "sidst_opdateret": "2026-12-19T10:10:33+00:00"
   },
   {
    "id": "35401725",
@@ -11282,7 +11300,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:59+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:41+00:00"
   },
   {
    "id": "43590936",
@@ -11410,7 +11428,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:59+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:41+00:00"
   },
   {
    "id": "45688992",
@@ -11518,7 +11536,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:49+00:00"
+   "sidst_opdateret": "2026-12-19T10:10:28+00:00"
   },
   {
    "id": "25511824",
@@ -11645,7 +11663,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:58+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:40+00:00"
   },
   {
    "id": "35052542",
@@ -11825,7 +11843,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:58+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:40+00:00"
   },
   {
    "id": "43931946",
@@ -11934,7 +11952,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:57+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:39+00:00"
   },
   {
    "id": "27923372",
@@ -12043,7 +12061,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:42+00:00"
+   "sidst_opdateret": "2026-12-19T10:10:21+00:00"
   },
   {
    "id": "43091743",
@@ -12152,7 +12170,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:33+00:00"
+   "sidst_opdateret": "2026-12-19T10:10:14+00:00"
   },
   {
    "id": "45479552",
@@ -12364,7 +12382,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:36:29+00:00"
+   "sidst_opdateret": "2026-12-19T10:10:10+00:00"
   },
   {
    "id": "42058238",
@@ -12487,7 +12505,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:35:57+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:39+00:00"
   },
   {
    "id": "33511760",
@@ -12596,7 +12614,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:24+00:00"
+   "sidst_opdateret": "2026-12-19T10:10:05+00:00"
   },
   {
    "id": "43824007",
@@ -12706,7 +12724,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:56+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:38+00:00"
   },
   {
    "id": "41982373",
@@ -12809,7 +12827,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:35:56+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:38+00:00"
   },
   {
    "id": "41298332",
@@ -14392,7 +14410,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:15+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:56+00:00"
   },
   {
    "id": "31260310",
@@ -14548,7 +14566,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:36:15+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:56+00:00"
   },
   {
    "id": "16341940",
@@ -14651,7 +14669,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:14+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:55+00:00"
   },
   {
    "id": "35029605",
@@ -14754,7 +14772,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:14+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:55+00:00"
   },
   {
    "id": "35640827",
@@ -14858,7 +14876,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:13+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:54+00:00"
   },
   {
    "id": "41232641",
@@ -14962,7 +14980,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:13+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:54+00:00"
   },
   {
    "id": "44708604",
@@ -15065,7 +15083,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:12+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:53+00:00"
   },
   {
    "id": "26734584",
@@ -15168,7 +15186,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:12+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:53+00:00"
   },
   {
    "id": "39596326",
@@ -15271,7 +15289,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:11+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:52+00:00"
   },
   {
    "id": "43613367",
@@ -15374,7 +15392,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:11+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:52+00:00"
   },
   {
    "id": "30358325",
@@ -15477,7 +15495,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:10+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:51+00:00"
   },
   {
    "id": "43890514",
@@ -15580,7 +15598,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:10+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:51+00:00"
   },
   {
    "id": "43238779",
@@ -15683,7 +15701,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:09+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:50+00:00"
   },
   {
    "id": "40612904",
@@ -15786,7 +15804,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:08+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:49+00:00"
   },
   {
    "id": "41558342",
@@ -15889,7 +15907,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:07+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:48+00:00"
   },
   {
    "id": "41714026",
@@ -15992,7 +16010,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:06+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:47+00:00"
   },
   {
    "id": "42934607",
@@ -16095,7 +16113,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:06+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:47+00:00"
   },
   {
    "id": "44974673",
@@ -16198,7 +16216,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:05+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:46+00:00"
   },
   {
    "id": "37412392",
@@ -16301,7 +16319,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:04+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:46+00:00"
   },
   {
    "id": "43056220",
@@ -16439,7 +16457,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:36:03+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:44+00:00"
   },
   {
    "id": "28991169",
@@ -16542,7 +16560,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:03+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:45+00:00"
   },
   {
    "id": "27462685",
@@ -16646,7 +16664,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:02+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:44+00:00"
   },
   {
    "id": "44556987",
@@ -16749,7 +16767,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:02+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:43+00:00"
   },
   {
    "id": "36068620",
@@ -16968,7 +16986,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:40:54+00:00"
+   "sidst_opdateret": "2026-12-19T10:14:34+00:00"
   },
   {
    "id": "44262606",
@@ -17077,7 +17095,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:40:05+00:00"
+   "sidst_opdateret": "2026-12-19T10:13:45+00:00"
   },
   {
    "id": "43613529",
@@ -17186,7 +17204,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:38:01+00:00"
+   "sidst_opdateret": "2026-12-19T10:11:38+00:00"
   },
   {
    "id": "40021124",
@@ -17314,7 +17332,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:37:28+00:00"
+   "sidst_opdateret": "2026-12-19T10:11:04+00:00"
   },
   {
    "id": "40465820",
@@ -18240,7 +18258,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:55:35+00:00"
+   "sidst_opdateret": "2026-12-19T10:29:19+00:00"
   },
   {
    "id": "31468051",
@@ -18343,7 +18361,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:52:21+00:00"
+   "sidst_opdateret": "2026-12-19T10:26:08+00:00"
   },
   {
    "id": "26817374",
@@ -18445,7 +18463,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:51:50+00:00"
+   "sidst_opdateret": "2026-12-19T10:25:37+00:00"
   },
   {
    "id": "33640552",
@@ -18652,7 +18670,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:50:06+00:00"
+   "sidst_opdateret": "2026-12-19T10:23:53+00:00"
   },
   {
    "id": "42869562",
@@ -18756,7 +18774,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:48:46+00:00"
+   "sidst_opdateret": "2026-12-19T10:22:34+00:00"
   },
   {
    "id": "42292540",
@@ -18865,7 +18883,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:16+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:57+00:00"
   },
   {
    "id": "34884226",
@@ -18968,7 +18986,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:48:27+00:00"
+   "sidst_opdateret": "2026-12-19T10:22:15+00:00"
   },
   {
    "id": "41345330",
@@ -19071,7 +19089,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:48:02+00:00"
+   "sidst_opdateret": "2026-12-19T10:21:50+00:00"
   },
   {
    "id": "45559629",
@@ -19174,7 +19192,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:46:51+00:00"
+   "sidst_opdateret": "2026-12-19T10:20:39+00:00"
   },
   {
    "id": "41434597",
@@ -19215,7 +19233,7 @@
     "kommune": "V. Hjermitslev",
     "region": "Nordjylland",
     "stiftet": "2020-06-09",
-    "status": "UNDERTVANGSOPLØSNING",
+    "status": "UNDERKONKURS",
     "ansatte": null,
     "ejere": [],
     "ledelse": [],
@@ -19278,7 +19296,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:45:57+00:00"
+   "sidst_opdateret": "2026-12-19T10:20:08+00:00"
   },
   {
    "id": "44762595",
@@ -19381,7 +19399,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:46:10+00:00"
+   "sidst_opdateret": "2026-12-19T10:20:15+00:00"
   },
   {
    "id": "45071642",
@@ -19484,7 +19502,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:45:08+00:00"
+   "sidst_opdateret": "2026-12-19T10:18:56+00:00"
   },
   {
    "id": "15262206",
@@ -19587,7 +19605,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:42:45+00:00"
+   "sidst_opdateret": "2026-12-19T10:16:34+00:00"
   },
   {
    "id": "42870447",
@@ -19690,7 +19708,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:43:11+00:00"
+   "sidst_opdateret": "2026-12-19T10:17:00+00:00"
   },
   {
    "id": "45690725",
@@ -19914,7 +19932,7 @@
      ]
     }
    ],
-   "sidst_opdateret": "2026-12-18T10:36:17+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:58+00:00"
   },
   {
    "id": "44511096",
@@ -20018,7 +20036,7 @@
     "Ejerfortegnelsen kunne ikke slås op"
    ],
    "relationer": [],
-   "sidst_opdateret": "2026-12-18T10:36:16+00:00"
+   "sidst_opdateret": "2026-12-19T10:09:57+00:00"
   }
  ]
 }
